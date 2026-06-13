@@ -1,0 +1,454 @@
+# AuthentiHire
+
+## AI-Powered Deepfake & Interview Fraud Detection Platform
+
+AuthentiHire is an intelligent interview verification system designed to prevent impersonation, deepfake participation, AI-assisted cheating, and fraudulent behavior during online interviews.
+
+The platform continuously monitors candidates using facial verification, voice verification, eye-tracking analysis, liveness detection, and AI-answer detection to generate a real-time risk score for recruiters.
+
+---
+
+# Problem Statement
+
+Remote hiring has increased significantly, creating new challenges:
+
+- Candidate impersonation
+- Deepfake participation
+- AI-generated interview answers
+- External assistance during interviews
+- Identity fraud
+
+Recruiters currently have limited tools to verify whether the actual candidate is attending the interview and answering independently.
+
+---
+
+# Solution
+
+AuthentiHire provides a real-time interview monitoring system that:
+
+- Verifies candidate identity
+- Tracks eye movement
+- Detects liveness
+- Monitors voice consistency
+- Detects AI-generated answers
+- Calculates interview risk score
+- Generates recruiter reports
+
+---
+
+# Features
+
+## Face Verification
+
+Compares candidate registration photo with live interview feed.
+
+### Purpose
+
+Detects impersonation attempts.
+
+---
+
+## Voice Verification
+
+Compares registered voice sample with interview voice.
+
+### Purpose
+
+Detects speaker mismatch.
+
+---
+
+## Eye Tracking
+
+Tracks candidate gaze direction.
+
+### Purpose
+
+Detects excessive off-screen activity that may indicate:
+
+- Reading AI-generated answers
+- Using another screen
+- External assistance
+
+---
+
+## Liveness Detection
+
+Monitors blinking and facial movement.
+
+### Purpose
+
+Detects:
+
+- Static images
+- Recorded videos
+- Deepfake attempts
+
+---
+
+## AI Answer Detection
+
+Analyzes interview responses.
+
+### Purpose
+
+Identifies:
+
+- ChatGPT-assisted answers
+- Scripted responses
+- Unnaturally perfect responses
+
+---
+
+## Emotion Analysis
+
+Tracks emotional signals.
+
+### Purpose
+
+Measures:
+
+- Confidence
+- Nervousness
+- Stress
+
+---
+
+## Risk Engine
+
+Combines all verification modules.
+
+### Risk Levels
+
+| Score | Status |
+|---------|---------|
+| 0-30 | SAFE |
+| 31-60 | SUSPICIOUS |
+| 61-100 | HIGH RISK |
+
+---
+
+# System Architecture
+
+```text
+Frontend
+   |
+   ▼
+Flask API
+   |
+   ▼
+AI Services
+   |
+   ├── Face Verification
+   ├── Voice Verification
+   ├── Eye Tracking
+   ├── Liveness Detection
+   ├── AI Answer Detection
+   |
+   ▼
+Risk Engine
+   |
+   ▼
+SQLite Database
+   |
+   ▼
+Dashboard & Reports
+```
+
+---
+
+# Project Structure
+
+```text
+AUTHENTIHIRE/
+│
+├── backend/
+├── frontend/
+├── ml_models/
+├── tests/
+├── docs/
+├── deployment/
+│
+├── README.md
+├── requirements.txt
+├── .env
+├── .gitignore
+└── run.py
+```
+
+---
+
+# Technology Stack
+
+## Frontend
+
+- HTML
+- CSS
+- JavaScript
+
+## Backend
+
+- Flask
+- Flask-CORS
+
+## Database
+
+- SQLite
+
+## AI / Machine Learning
+
+- DeepFace
+- OpenCV
+- MediaPipe
+- Whisper
+- NumPy
+- Scikit-learn
+
+---
+
+# Database Schema
+
+## Candidates
+
+```sql
+id
+name
+email
+photo_path
+voice_path
+created_at
+```
+
+## Interviews
+
+```sql
+id
+candidate_id
+risk_score
+status
+created_at
+```
+
+## Events
+
+```sql
+id
+interview_id
+event_type
+confidence
+timestamp
+```
+
+## Reports
+
+```sql
+id
+interview_id
+candidate_name
+risk_score
+status
+recommendation
+created_at
+```
+
+---
+
+# Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/yourusername/authentihire.git
+
+cd authentihire
+```
+
+---
+
+## Create Virtual Environment
+
+### Windows
+
+```bash
+python -m venv venv
+
+venv\Scripts\activate
+```
+
+### Linux / Mac
+
+```bash
+python3 -m venv venv
+
+source venv/bin/activate
+```
+
+---
+
+## Install Requirements
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Initialize Database
+
+```bash
+cd backend/database
+
+python init_db.py
+```
+
+Expected Output:
+
+```text
+AuthentiHire Database Created Successfully
+```
+
+---
+
+# Run Application
+
+From project root:
+
+```bash
+python run.py
+```
+
+Server:
+
+```text
+http://localhost:5000
+```
+
+---
+
+# API Endpoints
+
+## Register Candidate
+
+```http
+POST /api/register
+```
+
+---
+
+## Login
+
+```http
+POST /api/login
+```
+
+---
+
+## Analyze Interview Frame
+
+```http
+POST /api/analyze-frame
+```
+
+---
+
+## Dashboard
+
+```http
+GET /api/dashboard
+```
+
+---
+
+## Reports
+
+```http
+GET /api/report/<id>
+```
+
+---
+
+## Analytics
+
+```http
+GET /api/analytics
+```
+
+---
+
+# Running Tests
+
+```bash
+python tests/test_face.py
+
+python tests/test_voice.py
+
+python tests/test_eye.py
+
+python tests/test_liveness.py
+
+python tests/test_risk.py
+
+python tests/test_api.py
+```
+
+---
+
+# Future Enhancements
+
+## Browser Monitoring
+
+Detect tab switching during interviews.
+
+---
+
+## Multi-Face Detection
+
+Detect additional people in room.
+
+---
+
+## Screen Monitoring
+
+Detect external AI tools being used.
+
+---
+
+## Real-Time Recruiter Alerts
+
+Notify recruiters when suspicious behavior occurs.
+
+---
+
+## Enterprise Dashboard
+
+Multi-company support with analytics.
+
+---
+
+# Use Cases
+
+- Remote Hiring
+- University Admissions
+- Online Examinations
+- Identity Verification
+- HR Compliance
+
+---
+
+# Team
+
+Project Name:
+
+**AuthentiHire**
+
+Tagline:
+
+**"Trust Every Interview."**
+
+---
+
+# License
+
+MIT License
+
+Copyright © 2026 AuthentiHire

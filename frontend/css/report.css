@@ -1,0 +1,61 @@
+.report-container {
+    width: 90%;
+    margin: auto;
+    padding-top: 30px;
+}
+
+.report-header {
+    background: #1e3a8a;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.report-title {
+    font-size: 30px;
+    text-align: center;
+}
+
+.report-card {
+    margin-top: 20px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+.report-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.report-label {
+    font-weight: bold;
+}
+
+.report-value {
+    color: #374151;
+}
+
+.report-risk-safe {
+    color: green;
+    font-weight: bold;
+}
+
+.report-risk-warning {
+    color: orange;
+    font-weight: bold;
+}
+
+.report-risk-danger {
+    color: red;
+    font-weight: bold;
+}
+
+pre {
+    background: #f3f4f6;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+}

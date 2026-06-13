@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - AuthentiHire</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/api.js"></script>
+    <script src="js/register.js" defer></script>
+</head>
+<body>
+
+<div class="auth-shell">
+    <header class="navbar">
+        <div class="logo">AuthentiHire</div>
+        <nav class="nav-links">
+            <a href="login.html">Log In</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <div class="auth-card">
+            <h2>Create your AuthentiHire account</h2>
+            <p class="small-text">Register your profile and start secure interviews.</p>
+
+            <div id="regMessage" class="reg-message"></div>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Full Name"
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+            >
+
+            <button class="btn btn-gloss" onclick="registerCandidate()">
+                Register
+            </button>
+
+            <p class="small-text">Already have an account? <a class="small-link" href="login.html">Login</a></p>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - AuthentiHire</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/api.js"></script>
+    <script src="js/camera.js" defer></script>
+    <script src="js/login.js" defer></script>
+</head>
+<body>
+
+<div class="auth-shell">
+    <header class="navbar">
+        <div class="logo">AuthentiHire</div>
+        <nav class="nav-links">
+            <a href="login.html">Log In</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <div class="auth-card">
+            <h2>Welcome back</h2>
+            <p class="small-text">Enter your registered email to continue.</p>
+
+            <div id="loginMessage" class="login-message"></div>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+            >
+
+            <button class="btn btn-gloss" onclick="loginUser()">
+                Login
+            </button>
+
+            <p class="small-text">Don’t have an account? <a class="small-link" href="register.html">Register</a></p>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

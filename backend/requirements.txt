@@ -1,0 +1,17 @@
+Flask
+python-dotenv
+sqlalchemy
+flask-cors
+requests
+numpy
+deepface
+opencv-python-headless
+tensorflow
+scikit-learn
+librosa
+soundfile
+Pillow
+scipy
+torch
+torchaudio
+torchvision

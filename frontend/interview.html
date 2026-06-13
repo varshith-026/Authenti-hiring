@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Monitor</title>
+
+    <link rel="stylesheet" href="css/interview.css">
+
+    <script src="js/api.js"></script>
+    <script src="js/camera.js" defer></script>
+    <script src="js/microphone.js" defer></script>
+    <script src="js/interview.js" defer></script>
+    <script src="js/risk_monitor.js" defer></script>
+</head>
+<body>
+
+<div class="interview-container">
+    <div class="video-container">
+        <video
+            id="video"
+            autoplay
+            muted
+        ></video>
+    </div>
+
+    <div class="monitor-grid">
+        <div class="monitor-card">
+            <h3>Eye Tracking</h3>
+            <div id="eyeStatus" class="monitor-value">Waiting...</div>
+        </div>
+
+        <div class="monitor-card">
+            <h3>Liveness</h3>
+            <div id="livenessStatus" class="monitor-value">Waiting...</div>
+        </div>
+
+        <div class="monitor-card">
+            <h3>Risk Score</h3>
+            <div id="riskScore" class="monitor-value">0</div>
+        </div>
+
+        <div class="monitor-card">
+            <h3>Status</h3>
+            <div id="riskStatus" class="monitor-value">SAFE</div>
+        </div>
+
+        <div class="monitor-card monitor-card-full">
+            <button id="aiMatchTestButton" class="monitor-button">Test AI Match Popup</button>
+        </div>
+    </div>
+</div>
+
+<!-- AI match popup -->
+<div id="aiMatchPopup" class="ai-match-popup hidden" aria-live="polite"></div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function(){
+        if (window.startCamera) window.startCamera();
+    });
+</script>
+
+</body>
+</html>

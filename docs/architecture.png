@@ -1,0 +1,32 @@
+┌──────────────────────┐
+│      Frontend        │
+│ HTML CSS JavaScript  │
+└──────────┬───────────┘
+           │
+           ▼
+┌──────────────────────┐
+│     Flask APIs       │
+│ Register Login Risk  │
+└──────────┬───────────┘
+           │
+ ┌─────────┼─────────┐
+ ▼         ▼         ▼
+
+Face     Voice     Eye
+Model    Model     Model
+
+ ▼         ▼         ▼
+
+      Risk Engine
+
+           ▼
+
+      Reports
+
+           ▼
+
+      Dashboard
+
+           ▼
+
+       SQLite

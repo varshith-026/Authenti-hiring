@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  web:
+    build: ./backend
+    command: python app.py
+    volumes:
+      - ./backend:/app
+      - ./frontend:/app/frontend
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=development
+      - SECRET_KEY=${SECRET_KEY}
+      - DATABASE_URL=${DATABASE_URL}

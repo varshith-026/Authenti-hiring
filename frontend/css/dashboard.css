@@ -1,0 +1,52 @@
+.dashboard-header {
+    background: #111827;
+    color: white;
+    padding: 20px;
+}
+
+.dashboard-title {
+    font-size: 28px;
+    text-align: center;
+}
+
+.dashboard-card {
+    background: white;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+}
+
+table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+table tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+.status-safe {
+    color: green;
+    font-weight: bold;
+}
+
+.status-warning {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-danger {
+    color: red;
+    font-weight: bold;
+}

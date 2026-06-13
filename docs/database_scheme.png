@@ -1,0 +1,42 @@
+candidates
+-----------
+id
+name
+email
+photo_path
+voice_path
+
+        │
+
+        ▼
+
+interviews
+-----------
+id
+candidate_id
+risk_score
+status
+
+        │
+
+        ▼
+
+events
+-----------
+id
+interview_id
+event_type
+confidence
+
+        │
+
+        ▼
+
+reports
+-----------
+id
+interview_id
+candidate_name
+risk_score
+status
+recommendation
